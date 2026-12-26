@@ -48,3 +48,5 @@
     - [AppleSupportPkg](https://github.com/acidanthera/AppleSupportPkg)
     - [MacInfoPkg](https://github.com/acidanthera/MacInfoPkg)
     - [OpenCorePkg](https://github.com/acidanthera/OpenCorePkg)
+
+[Anthropic / Claude 数据使用声明](./ANTHROPIC-DATA-USE.md)
